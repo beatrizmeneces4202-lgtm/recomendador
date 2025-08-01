@@ -1,0 +1,14 @@
+# Librerías base
+pandas
+numpy
+
+# Machine Learning
+scikit-learn
+
+# Interfaz web
+gradio
+
+# Base de datos (opcional para expansión)
+sqlalchemy
+
+pip install -r requirements.txt
